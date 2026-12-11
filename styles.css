@@ -297,3 +297,9 @@ a:hover .arrow-icon, a:focus-visible .arrow-icon { transform: translateX(4px); }
 .skip-link:focus {
   transform: translateY(0);
 }
+
+@media (max-width: 480px) {
+  #top img[src*="aurevon-metal-a.svg"] {
+    display: none !important;
+  }
+}
