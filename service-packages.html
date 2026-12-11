@@ -299,22 +299,52 @@
       </div>
 
       <form id="projectForm">
-        <input type="text" id="business" placeholder="Business / Organisation" required>
+        <div class="form-field">
+          <label for="business">Business or organisation</label>
+          <input
+            type="text"
+            id="business"
+            name="business"
+            autocomplete="organization"
+            required
+          >
+        </div>
 
-        <input type="email" id="email" placeholder="Your email address" required>
+        <div class="form-field">
+          <label for="email">Email address</label>
+          <input
+          type="email"
+          id="email"
+          name="email"
+          autocomplete="email"
+          required
+          >
+        </div>
 
-        <select id="package" required>
-          <option value="">Select a package</option>
-          <option>Essential</option>
-          <option>Professional</option>
-          <option>Enterprise</option>
-          <option>Custom Project</option>
-        </select>
+        <div class="form-field">
+          <label for="package">Package</label>
+          <select id="package" name="package" required>
+            <option value="">Select a package</option>
+            <option value="Essential">Essential</option>
+            <option value="Professional">Professional</option>
+            <option value="Enterprise">Enterprise</option>
+            <option value="Custom Project">Custom Project</option>
+            </select>
+        </div>
 
-        <textarea id="details" placeholder="Tell us about your project..." required></textarea>
+        <div class="form-field">
+          <label for="details">Tell us about your project</label>
+          <textarea id="details" name="details" required></textarea>
+        </div>
+
+        <p class="form-note">
+          This opens a WhatsApp draft with the details above. Review it there;
+          nothing is sent until you tap Send.
+        </p>
 
         <button type="submit">PREPARE PROJECT ENQUIRY</button>
-        <p id="formMessage" style="font-size:12px;color:#929ba7;"></p>
+
+        <p id="formMessage" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
@@ -323,7 +353,7 @@
   class="site-footer"><a class="brand-lockup" href="#top"
 >
 <img class="brand-mark" src="assets/favicon.svg" alt="">
-<span class="brand-name">AUREVON <span class="brand-name2">TECHNOLOGIES</span></a> <p>© 2026 Aurevon Technologies. All rights reserved.</p> <p>Designed with intension.</p>
+<span class="brand-name">AUREVON <span class="brand-name2">TECHNOLOGIES</span></a> <p>© 2026 Aurevon Technologies. All rights reserved.</p> <p>Designed with intention.</p>
 </footer>
 </main>
 
@@ -721,6 +751,22 @@ details p {
 form {
   display: grid;
   gap: 14px;
+}
+
+#projectForm .form-field {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+#projectForm label {
+  font-size: 0.9rem;
+}
+
+#projectForm .form-note {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0 0 1rem;
 }
 
 input, textarea, select {

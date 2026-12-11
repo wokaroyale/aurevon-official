@@ -259,3 +259,41 @@ a:hover .arrow-icon, a:focus-visible .arrow-icon { transform: translateX(4px); }
   z-index: 1;
   inset: 0;
 }
+
+@media (max-width: 640px) {
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  header nav {
+    display: flex !important;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    order: 2;
+    gap: 0.5rem 1rem;
+  }
+
+  header nav a {
+    display: inline-flex !important;
+    padding: 0.35rem 0;
+    font-size: 0.875rem;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1000;
+  padding: 0.75rem 1rem;
+  background: #fff;
+  color: #080b12;
+  transform: translateY(-160%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
