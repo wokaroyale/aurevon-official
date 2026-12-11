@@ -283,6 +283,23 @@ a:hover .arrow-icon, a:focus-visible .arrow-icon { transform: translateX(4px); }
   }
 }
 
+@media(max-width: 850px) {
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .pricing-grid { grid-template-columns: 1fr; }
+  .process-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 600px) {
+  .nav-links { display: none; }
+  .hero { min-height: 570px; }
+  section { padding: 75px 0; }
+  .services-grid, .addons, .process-grid, .contact-box {
+    grid-template-columns: 1fr;
+  }
+  h1 { letter-spacing: -2px; }
+  .contact-box { gap: 35px; }
+}
+
 .skip-link {
   position: absolute;
   top: 0.5rem;
