@@ -63,7 +63,7 @@ a:hover .arrow-icon, a:focus-visible .arrow-icon { transform: translateX(4px); }
 .section-heading h2 em, .about-copy h2 em, .contact-main h2 em { color: var(--steel); font-style: normal; }
 .section-intro { margin: 0 0 8px; color: #78889e; font-size: 16px; line-height: 1.7; }
 .section-intro,
-.project-description {
+.project-description1 {
   width: 100%;
   max-width: none;
   box-sizing: border-box;
