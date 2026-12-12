@@ -61,7 +61,8 @@ a:hover .arrow-icon, a:focus-visible .arrow-icon { transform: translateX(4px); }
 .section-index { margin: 0 0 25px; color: var(--electric-blue); }
 .section-heading h2 { font-size: clamp(54px, 7.2vw, 98px); line-height: .98; }
 .section-heading h2 em, .about-copy h2 em, .contact-main h2 em { color: var(--steel); font-style: normal; }
-.section-intro { max-width: 350px; margin: 0 0 8px; color: #5c6571; font-size: 16px; line-height: 1.7; }
+.section-intro { max-width: 800px; margin: 0 0 8px; color: #788392; font-size: 16px; line-height: 1.7; }
+.project-description {max-width: 800px; margin: 0 0 8px; color: #788392; font-size: 16px; line-height: 1.7; }
 .work-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(260px, .75fr); align-items: start; column-gap: clamp(26px, 4vw, 58px); row-gap: 88px; margin-top: clamp(72px, 10vw, 126px); }
 .work-card { min-width: 0; }
 .work-card--cedna { padding-top: 6.5%; }
