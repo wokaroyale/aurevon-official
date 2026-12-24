@@ -37,3 +37,29 @@
     clear();
   }, { once: true });
 })();
+
+// AUREVON PROJECT ENQUIRY
+const projectForm = document.getElementById("projectForm");
+
+if (projectForm) {
+    projectForm.addEventListener("submit", function(e) {
+        e.preventDefault();
+
+        const name = projectForm.querySelector('[name="name"]')?.value || "";
+        const email = projectForm.querySelector('[name="email"]')?.value || "";
+        const service = projectForm.querySelector('[name="service"]')?.value || "";
+        const details = projectForm.querySelector("#details")?.value || "";
+
+        const subject = encodeURIComponent("New Aurevon Project Enquiry");
+
+        const body = encodeURIComponent(
+            `Name: ${name}\n` +
+            `Email: ${email}\n` +
+            `Service: ${service}\n\n` +
+            `Project Details:\n${details}`
+        );
+
+        window.location.href =
+            `mailto:aurevontechng@gmail.com?subject=${subject}&body=${body}`;
+    });
+}
